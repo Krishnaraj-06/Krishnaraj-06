@@ -9,6 +9,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnarajsingh06/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Krishnaraj_007/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://github.com/Krishnaraj-06/boss-os)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/Krishnaraj_06)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhkrishnaraj027@gmail.com)
@@ -89,14 +90,13 @@ Computer Engineering undergraduate (Class of 2027, University of Mumbai) buildin
 
 ### DSA & LeetCode Progress
 
-* Focus areas in **C++** and **Python**: Graphs, Dynamic Programming, Trees & Tries, Sliding Window, and Greedy/Heap patterns.
-* *(LeetCode streak & submission heatmap card ready to connect—add your LeetCode username in the `leetcard` URL below once confirmed.)*
+* Active problem-solving on LeetCode ([`Krishnaraj_007`](https://leetcode.com/u/Krishnaraj_007/)) in **C++** and **Python**: Graphs, Dynamic Programming, Trees & Tries, Sliding Window, and Greedy/Heap patterns.
 
-<!--
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats & Streak" />
+  <a href="https://leetcode.com/u/Krishnaraj_007/">
+    <img src="https://leetcard.jacoblin.cool/Krishnaraj_007?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats & Streak" />
+  </a>
 </div>
--->
 
 ---
 
