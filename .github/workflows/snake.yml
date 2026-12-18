@@ -46,16 +46,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Collect generated SVGs into dist
+      - name: Collect generated SVGs into out
         run: |
-          mkdir -p dist/cards dist/3d-contrib
-          cp -r profile-summary-card-output/tokyonight/* dist/cards/
-          cp -r profile-3d-contrib/* dist/3d-contrib/
+          mkdir -p out/cards out/3d-contrib
+          cp -r dist/* out/
+          cp -r profile-summary-card-output/tokyonight/* out/cards/
+          cp -r profile-3d-contrib/* out/3d-contrib/
 
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
