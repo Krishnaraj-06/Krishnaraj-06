@@ -1,8 +1,8 @@
-name: Generate Contribution Snake
+name: Update Profile Analytics & Graphs
 
 on:
   schedule:
-    - cron: "0 0 * * 0"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate GitHub contribution snake SVGs
         uses: Platane/snk@v3
         with:
@@ -24,7 +27,32 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push snake SVGs to output branch
+      - name: Generate GitHub profile summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          NAME: Krishnaraj Singh
+          TIME_ZONE: Asia/Kolkata
+          THEME: tokyonight
+          ANIMATION: sequence
+          DURATION: "3.5"
+          AUTO_PUSH: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate 3D isometric contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect generated SVGs into dist
+        run: |
+          mkdir -p dist/cards dist/3d-contrib
+          cp -r profile-summary-card-output/tokyonight/* dist/cards/
+          cp -r profile-3d-contrib/* dist/3d-contrib/
+
+      - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

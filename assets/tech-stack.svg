@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-label="Krishnaraj Singh Animated Engineering Stack">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="trackClip">
+      <rect x="16" y="42" width="848" height="120" rx="8" />
+    </clipPath>
+    <style>
+      .title { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #94a3b8; }
+      .sub { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #64748b; }
+      .pill-bg { fill: #161b22; stroke: #263143; stroke-width: 1; }
+      .pill-text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #e2e8f0; }
+      .pulse { animation: pulseGlow 2.4s ease-in-out infinite; transform-origin: 28px 22px; }
+      .row-left { animation: marqueeLeft 34s linear infinite; }
+      .row-right { animation: marqueeRight 36s linear infinite; }
+      @keyframes marqueeLeft {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1500px); }
+      }
+      @keyframes marqueeRight {
+        0% { transform: translateX(-1500px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="174" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="40" y="1" width="800" height="2" rx="1" fill="url(#topAccent)" />
+
+  <circle class="pulse" cx="28" cy="22" r="4" fill="#38bdf8" />
+  <text x="40" y="26" class="title">CORE ENGINEERING &amp; AI INFRASTRUCTURE</text>
+  <text x="858" y="26" text-anchor="end" class="sub">BACKEND • DATA SYSTEMS • APPLIED AI</text>
+
+  <g clip-path="url(#trackClip)">
+    <!-- Row 1: Systems, Backends & Polyglot Data -->
+    <g class="row-left">
+      <g transform="translate(0, 52)">
+        <g transform="translate(0, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">Python</text></g>
+        <g transform="translate(150, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#60a5fa" /><text x="31" y="24" class="pill-text">C++ / DSA</text></g>
+        <g transform="translate(300, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#3b82f6" /><text x="31" y="24" class="pill-text">TypeScript</text></g>
+        <g transform="translate(450, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#a78bfa" /><text x="31" y="24" class="pill-text">C# / .NET</text></g>
+        <g transform="translate(600, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#2dd4bf" /><text x="31" y="24" class="pill-text">FastAPI</text></g>
+        <g transform="translate(750, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#34d399" /><text x="31" y="24" class="pill-text">Express.js</text></g>
+        <g transform="translate(900, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#60a5fa" /><text x="31" y="24" class="pill-text">PostgreSQL</text></g>
+        <g transform="translate(1050, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">PostGIS</text></g>
+        <g transform="translate(1200, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#22d3ee" /><text x="31" y="24" class="pill-text">Neo4j</text></g>
+        <g transform="translate(1350, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#818cf8" /><text x="31" y="24" class="pill-text">pgvector</text></g>
+
+        <!-- Seamless repeat -->
+        <g transform="translate(1500, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">Python</text></g>
+        <g transform="translate(1650, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#60a5fa" /><text x="31" y="24" class="pill-text">C++ / DSA</text></g>
+        <g transform="translate(1800, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#3b82f6" /><text x="31" y="24" class="pill-text">TypeScript</text></g>
+        <g transform="translate(1950, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#a78bfa" /><text x="31" y="24" class="pill-text">C# / .NET</text></g>
+        <g transform="translate(2100, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#2dd4bf" /><text x="31" y="24" class="pill-text">FastAPI</text></g>
+        <g transform="translate(2250, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#34d399" /><text x="31" y="24" class="pill-text">Express.js</text></g>
+        <g transform="translate(2400, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#60a5fa" /><text x="31" y="24" class="pill-text">PostgreSQL</text></g>
+        <g transform="translate(2550, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">PostGIS</text></g>
+        <g transform="translate(2700, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#22d3ee" /><text x="31" y="24" class="pill-text">Neo4j</text></g>
+        <g transform="translate(2850, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#818cf8" /><text x="31" y="24" class="pill-text">pgvector</text></g>
+      </g>
+    </g>
+
+    <!-- Row 2: Applied AI, Real-Time & Cloud -->
+    <g class="row-right">
+      <g transform="translate(0, 108)">
+        <g transform="translate(0, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#fb7185" /><text x="31" y="24" class="pill-text">Qdrant</text></g>
+        <g transform="translate(150, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">FAISS RAG</text></g>
+        <g transform="translate(300, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#f97316" /><text x="31" y="24" class="pill-text">PyTorch</text></g>
+        <g transform="translate(450, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#f59e0b" /><text x="31" y="24" class="pill-text">Grad-CAM</text></g>
+        <g transform="translate(600, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">Next.js</text></g>
+        <g transform="translate(750, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#e2e8f0" /><text x="31" y="24" class="pill-text">Socket.IO</text></g>
+        <g transform="translate(900, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#34d399" /><text x="31" y="24" class="pill-text">MapLibre GL</text></g>
+        <g transform="translate(1050, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#0ea5e9" /><text x="31" y="24" class="pill-text">Docker</text></g>
+        <g transform="translate(1200, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#fbbf24" /><text x="31" y="24" class="pill-text">AWS Cloud</text></g>
+        <g transform="translate(1350, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#a3e635" /><text x="31" y="24" class="pill-text">GitHub CI</text></g>
+
+        <!-- Seamless repeat -->
+        <g transform="translate(1500, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#fb7185" /><text x="31" y="24" class="pill-text">Qdrant</text></g>
+        <g transform="translate(1650, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">FAISS RAG</text></g>
+        <g transform="translate(1800, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#f97316" /><text x="31" y="24" class="pill-text">PyTorch</text></g>
+        <g transform="translate(1950, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#f59e0b" /><text x="31" y="24" class="pill-text">Grad-CAM</text></g>
+        <g transform="translate(2100, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#38bdf8" /><text x="31" y="24" class="pill-text">Next.js</text></g>
+        <g transform="translate(2250, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#e2e8f0" /><text x="31" y="24" class="pill-text">Socket.IO</text></g>
+        <g transform="translate(2400, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#34d399" /><text x="31" y="24" class="pill-text">MapLibre GL</text></g>
+        <g transform="translate(2550, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#0ea5e9" /><text x="31" y="24" class="pill-text">Docker</text></g>
+        <g transform="translate(2700, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#fbbf24" /><text x="31" y="24" class="pill-text">AWS Cloud</text></g>
+        <g transform="translate(2850, 0)"><rect class="pill-bg" width="138" height="40" rx="10" /><circle cx="18" cy="20" r="4.5" fill="#a3e635" /><text x="31" y="24" class="pill-text">GitHub CI</text></g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="16" y="42" width="52" height="120" fill="url(#fadeLeft)" />
+  <rect x="812" y="42" width="52" height="120" fill="url(#fadeRight)" />
+</svg>

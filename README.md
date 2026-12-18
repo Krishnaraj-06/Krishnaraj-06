@@ -13,6 +13,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://github.com/Krishnaraj-06/boss-os)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/Krishnaraj_06)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhkrishnaraj027@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Krishnaraj-06&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -32,6 +33,10 @@ Computer Engineering undergraduate (Class of 2027, University of Mumbai) buildin
 ### Animated Tech Stack
 
 <div align="center">
+
+<img src="./assets/tech-stack.svg" width="96%" alt="Animated Core Engineering and AI Stack" />
+
+<br/><br/>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,cs,dotnet,fastapi,flask,nodejs,express,react,nextjs,postgres,sqlite,mysql,mongodb,pytorch,docker,aws,githubactions,git&perline=7&theme=dark" alt="Tech Stack Icons" />
@@ -64,7 +69,7 @@ Computer Engineering undergraduate (Class of 2027, University of Mumbai) buildin
 
 ---
 
-### GitHub Activity & Contribution Graphs
+### GitHub Activity & Live Contribution Analytics
 
 <div align="center">
 
@@ -76,13 +81,30 @@ Computer Engineering undergraduate (Class of 2027, University of Mumbai) buildin
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnaraj-06&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="96%" alt="Krishnaraj-06 Contribution Activity Graph" />
+<img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/0-profile-details.svg" width="92%" alt="GitHub Profile Details and Contribution Graph" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/3d-contrib/profile-night-rainbow.svg" width="92%" alt="3D Isometric GitHub Contribution Calendar" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/3-stats.svg" alt="GitHub Commit & PR Stats" /></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/4-productive-time.svg" alt="Productive Coding Hours (IST)" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/1-repos-per-language.svg" alt="Repositories by Language" /></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/2-most-commit-language.svg" alt="Commits by Language" /></td>
+  </tr>
+</table>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Krishnaraj-06&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnaraj-06&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+
+<sub><i>Contribution graphs, 3D calendar, language distributions, and coding-hour heatmaps regenerate automatically every 6 hours and on every push via GitHub Actions.</i></sub>
 
 </div>
 
