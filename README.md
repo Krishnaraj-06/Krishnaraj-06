@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnarajsingh06/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Krishnaraj_007/)
 [![X](https://img.shields.io/badge/X-%40codee__99-0F172A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/codee_99)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://github.com/Krishnaraj-06/boss-os)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://krishnaraj-dev.vercel.app)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/Krishnaraj_06)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhkrishnaraj027@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=Krishnaraj-06&color=0EA5E9&style=for-the-badge&label=PROFILE+VIEWS)
