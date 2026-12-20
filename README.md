@@ -125,7 +125,7 @@ Computer Engineering undergraduate (Class of 2027, AP Shah Institute of Technolo
 ---
 
 <div align="center">
-  <sub>Open to 2027 SDE, Backend Engineering, and Applied AI roles · <a href="https://krishnaraj-dev.vercel.app">Portfolio</a> · <a href="https://krishnaraj-dev.vercel.app/resume.pdf">Resume</a> · <a href="https://www.linkedin.com/in/krishnarajsingh06/">LinkedIn</a> · <a href="https://x.com/codee_99">X (@codee_99)</a> · <a href="mailto:singhkrishnaraj027@gmail.com">singhkrishnaraj027@gmail.com</a></sub>
+  <sub>Mumbai, India · Open to 2027 SDE, Backend Engineering, and Applied AI roles · <a href="https://krishnaraj-dev.vercel.app">Portfolio</a> · <a href="https://krishnaraj-dev.vercel.app/resume.pdf">Resume</a> · <a href="https://www.linkedin.com/in/krishnarajsingh06/">LinkedIn</a> · <a href="https://x.com/codee_99">X (@codee_99)</a> · <a href="mailto:singhkrishnaraj027@gmail.com">singhkrishnaraj027@gmail.com</a></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=90&section=footer" width="100%" alt="Footer" />
 </div>
