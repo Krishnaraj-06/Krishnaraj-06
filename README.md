@@ -104,7 +104,7 @@ Computer Engineering undergraduate (Class of 2027, AP Shah Institute of Technolo
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Krishnaraj-06&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+<img src="https://raw.githubusercontent.com/Krishnaraj-06/Krishnaraj-06/output/cards/streak.svg" alt="GitHub Streak" />
 
 <sub><i>Contribution graphs, 3D calendar, language distributions, and coding-hour heatmaps regenerate automatically every 6 hours and on every push via GitHub Actions.</i></sub>
 
@@ -118,7 +118,7 @@ Computer Engineering undergraduate (Class of 2027, AP Shah Institute of Technolo
 
 <div align="center">
   <a href="https://leetcode.com/u/Krishnaraj_007/">
-    <img src="https://leetcard.jacoblin.cool/Krishnaraj_007?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats & Streak" />
+    <img src="https://leetcard.jacoblin.cool/Krishnaraj_007?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
   </a>
 </div>
 
