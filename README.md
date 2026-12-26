@@ -22,7 +22,7 @@
 
 ### Engineering Identity
 
-Computer Engineering undergraduate (Class of 2027, AP Shah Institute of Technology, University of Mumbai) building **concurrency-safe backends**, **graph/spatial/vector data pipelines**, and **deterministic guardrails around LLM workflows**.
+Computer Engineering undergraduate (Class of 2027, University of Mumbai) building **concurrency-safe backends**, **graph/spatial/vector data pipelines**, and **deterministic guardrails around LLM workflows**.
 
 * **AI Intern — Cisco**: Built **NetSage AI**, pairing evidence-constrained LLM network diagnosis with a 33-rule pure-Python (`ipaddress`) validator across 30 cases in 8 fault domains and a human-in-the-loop (HITL) Streamlit workbench (`12 pytest` tests in CI).
 * **Web Developer Intern — Elevate Labs**: Built an Express.js REST API (`task-3-book-api`) and responsive JavaScript interfaces across 4 feature-branch sprint deliverables.
